@@ -1,0 +1,1 @@
+Nhap n (1..100000): Nhap day so: Day tang dan: 1 2 4 5 6 

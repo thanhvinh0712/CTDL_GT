@@ -1,0 +1,8 @@
+Nhap so dia (1..15): Buoc 1: A -> C
+Buoc 2: A -> B
+Buoc 3: C -> B
+Buoc 4: A -> C
+Buoc 5: B -> A
+Buoc 6: B -> C
+Buoc 7: A -> C
+Tong so buoc: 7
