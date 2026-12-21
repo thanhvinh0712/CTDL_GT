@@ -1,0 +1,16 @@
+1 Doc file | 2 Them SV | 3 Tim ma | 4 Tang dan | 5 Giam dan | 0 Thoat
+Da doc file
+1 Doc file | 2 Them SV | 3 Tim ma | 4 Tang dan | 5 Giam dan | 0 Thoat
+1 Doc file | 2 Them SV | 3 Tim ma | 4 Tang dan | 5 Giam dan | 0 Thoat
+SV04 | 102 | Pham Dung | 8 8 9 | TB=8.33333
+1 Doc file | 2 Them SV | 3 Tim ma | 4 Tang dan | 5 Giam dan | 0 Thoat
+SV01 | 101 | Tran An | 8 9 7 | TB=8
+SV02 | 101 | Le Binh | 7 8 9 | TB=8
+SV03 | 102 | Nguyen Chi | 6 7 8 | TB=7
+SV04 | 102 | Pham Dung | 8 8 9 | TB=8.33333
+1 Doc file | 2 Them SV | 3 Tim ma | 4 Tang dan | 5 Giam dan | 0 Thoat
+SV04 | 102 | Pham Dung | 8 8 9 | TB=8.33333
+SV03 | 102 | Nguyen Chi | 6 7 8 | TB=7
+SV02 | 101 | Le Binh | 7 8 9 | TB=8
+SV01 | 101 | Tran An | 8 9 7 | TB=8
+1 Doc file | 2 Them SV | 3 Tim ma | 4 Tang dan | 5 Giam dan | 0 Thoat

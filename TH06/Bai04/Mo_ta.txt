@@ -1,0 +1,3 @@
+Chuyen trung to ve hau to
+Trang 29 ghi trùng Bài 3 và Bài 4. Giữ nguyên yêu cầu cả hai; hỗ trợ toán hạng nhiều ký tự, toán tử nhị phân + - * / ^ và ngoặc; không hỗ trợ dấu âm một ngôi.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

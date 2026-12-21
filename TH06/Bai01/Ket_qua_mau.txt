@@ -1,0 +1,13 @@
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+3
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+3
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+8 
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+false
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat
+false
+1 Push | 2 Pop | 3 Peek | 4 isEmpty | 5 isFull | 6 In | 0 Thoat

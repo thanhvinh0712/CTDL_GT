@@ -1,0 +1,8 @@
+1 Nhap ban phim | 2 Doc trongso.txt
+Vo huong
+0 5 0 0 
+5 0 2 0 
+0 2 0 7 
+0 0 7 0 
+Min: 2 -> 3 = 2
+Max: 3 -> 4 = 7

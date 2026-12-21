@@ -1,0 +1,5 @@
+So sanh vi tri 1: 3
+So sanh vi tri 2: 9
+So sanh vi tri 3: 2
+So sanh vi tri 4: 7
+Tim thay vi tri 4

@@ -1,0 +1,2 @@
+Nhap dinh xuat phat: DFS: 1 2 3 4 
+BFS: 1 2 3 4 

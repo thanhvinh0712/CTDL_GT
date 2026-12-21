@@ -1,0 +1,13 @@
+Max: 9
+Min: -4
+Tong: 13
+TBC: 1.625
+Tong NT: 5
+Dem NT: 2
+Am lon nhat: -2
+Duong nho nhat: 1
+Tong chinh phuong: 14
+Le: 3
+Chan: 5
+Doi xung: Khong
+NT dau tien: 2 (vi tri 5)

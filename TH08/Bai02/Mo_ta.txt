@@ -1,0 +1,3 @@
+Ma tran trong so, canh nho nhat lon nhat
+Quy ước trọng số 0 là không có cạnh. Nếu đề cho cạnh trọng số 0 cần quy ước khác.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

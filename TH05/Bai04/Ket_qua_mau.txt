@@ -1,0 +1,18 @@
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+1 | Tran An | CNTT1 | 8 7 6
+2 | Le Binh | CNTT2 | 4 6 7
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+1 | Tran An | CNTT1 | 8 7 6
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+2 | Le Binh | CNTT2 | 4 6 7
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+1
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+1 | Tran An | CNTT1 | 8 7 6
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+Da xoa: 1
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat
+2 | Le Binh | CNTT2 | 4 6 7
+1 In | 2 Tim ma | 3 Xoa ma | 4 Tim lop | 5 Dem Toan>=5 | 6 Tim ten | 7 Them SV | 0 Thoat

@@ -1,0 +1,3 @@
+Kiem tra duong di x den y va nguoc lai
+
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

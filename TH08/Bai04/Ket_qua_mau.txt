@@ -1,0 +1,3 @@
+1 Nhap ban phim | 2 Doc matranke.txt
+Nhap x y: 1 -> 4: Co
+4 -> 1: Co

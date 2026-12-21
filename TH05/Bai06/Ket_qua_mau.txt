@@ -1,0 +1,10 @@
+1 Tao danh sach LIFO | 2 Them khach | 3 Ban ve nguoi dang ky truoc | 4 Huy | 5 In | 0 Thoat
+1 Tao danh sach LIFO | 2 Them khach | 3 Ban ve nguoi dang ky truoc | 4 Huy | 5 In | 0 Thoat
+1 Tao danh sach LIFO | 2 Them khach | 3 Ban ve nguoi dang ky truoc | 4 Huy | 5 In | 0 Thoat
+0123456789 | Tran An | Vinh | 100000
+1 Tao danh sach LIFO | 2 Them khach | 3 Ban ve nguoi dang ky truoc | 4 Huy | 5 In | 0 Thoat
+2345678901 | Nguyen Chi | Hue | 150000
+1234567890 | Le Binh | Ha Noi | 200000
+1 Tao danh sach LIFO | 2 Them khach | 3 Ban ve nguoi dang ky truoc | 4 Huy | 5 In | 0 Thoat
+Da huy: 1
+1 Tao danh sach LIFO | 2 Them khach | 3 Ban ve nguoi dang ky truoc | 4 Huy | 5 In | 0 Thoat

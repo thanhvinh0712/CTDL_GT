@@ -1,0 +1,3 @@
+DFS va BFS tu file matranke.txt
+
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

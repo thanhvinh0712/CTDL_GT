@@ -1,0 +1,3 @@
+Quan ly sinh vien bang DSLK don
+Thêm mục 7 để nhập sinh viên vì đề chỉ nêu các chức năng quản lý.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

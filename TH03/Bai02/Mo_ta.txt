@@ -1,0 +1,3 @@
+Insertion Sort doc tep va ghi tung buoc
+Đọc input.txt, ghi output.txt (trong thư mục bài).
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

@@ -1,0 +1,17 @@
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+5 10 20 25 30 
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+20
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+Tim thay
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+5
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+10 20 25 
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 Tim | 7 Them sau | 8 Dem | 9 Xoa dau | 10 Xoa cuoi | 11 Xoa het | 12 In | 0 Thoat

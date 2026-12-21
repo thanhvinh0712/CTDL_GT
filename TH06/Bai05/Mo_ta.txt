@@ -1,0 +1,3 @@
+Chuyen tien to ve hau to
+Tách các toán hạng bằng dấu cách; dạng liền chỉ hỗ trợ toán hạng một ký tự.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

@@ -1,0 +1,5 @@
+Ga=18, chan=108
+Ga=27, chan=90
+Ga=22, chan=100
+Ga: 22
+Cho: 14

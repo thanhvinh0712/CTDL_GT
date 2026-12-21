@@ -1,0 +1,3 @@
+Bubble Sort tung buoc
+
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

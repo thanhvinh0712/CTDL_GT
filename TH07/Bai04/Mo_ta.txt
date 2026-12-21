@@ -1,0 +1,3 @@
+Quan ly sinh vien bang BST
+Mã và tên dùng string thay char[] để dễ nhập; chỉ mục theo mã SV, không trùng. Lưu/đọc có số lượng, mã, lớp (0 nếu không nhập), tên, 3 điểm.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

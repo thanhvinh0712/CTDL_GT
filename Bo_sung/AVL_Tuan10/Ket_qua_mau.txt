@@ -1,0 +1,17 @@
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+10 20 25 30 40 
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+20 10 30 25 40 
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+3
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+Tim thay
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat
+10 25 30 40 
+1 Them | 2 Xoa | 3 Tim | 4 Inorder | 5 Preorder | 6 Chieu cao | 0 Thoat

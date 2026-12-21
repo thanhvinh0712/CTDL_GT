@@ -1,0 +1,18 @@
+1 Nhap ban phim | 2 Doc matranke.txt
+Vo huong
+Dinh 1: 2
+Dinh 2: 1
+Dinh 3: 2
+Dinh 4: 1
+Dinh 5: 0
+TPLT 1: 1 2 3 4 
+TPLT 2: 5 
+Khong lien thong
+
+--- Noi dung matranke.txt ---
+5
+0 1 1 0 0 
+1 0 0 0 0 
+1 0 0 1 0 
+0 0 1 0 0 
+0 0 0 0 0 

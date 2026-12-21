@@ -1,0 +1,1 @@
+Bài tham khảo AVL theo mục tiêu tuần 10. Chèn, xóa, tìm kiếm, duyệt, chiều cao; dùng phép quay trái/phải để duy trì cân bằng. Không thuộc 47 đề cụ thể.

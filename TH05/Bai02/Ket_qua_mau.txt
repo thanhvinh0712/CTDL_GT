@@ -1,0 +1,7 @@
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 In | 0 Thoat
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 In | 0 Thoat
+5 10 20 30 
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 In | 0 Thoat
+20
+1 Them dau | 2 Them cuoi | 3 Nhieu dau | 4 Nhieu cuoi | 5 Nut thu n | 6 In | 0 Thoat

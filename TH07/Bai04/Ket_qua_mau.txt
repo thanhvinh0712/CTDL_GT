@@ -1,0 +1,24 @@
+1 Them | 2 In theo ma | 3 Tim/sua | 4 Luu | 5 Doc | 6 In theo ten | 0 Thoat
+Da doc file
+1 Them | 2 In theo ma | 3 Tim/sua | 4 Luu | 5 Doc | 6 In theo ten | 0 Thoat
+SV01 | 101 | Tran An | 8 9 7 | TB=8
+SV02 | 101 | Le Binh | 7 8 9 | TB=8
+SV03 | 102 | Nguyen Chi | 6 7 8 | TB=7
+1 Them | 2 In theo ma | 3 Tim/sua | 4 Luu | 5 Doc | 6 In theo ten | 0 Thoat
+1 In thong tin | 2 Cap nhat ten, Toan, Ly | 0 Quay lai
+SV02 | 101 | Le Binh | 7 8 9 | TB=8
+1 In thong tin | 2 Cap nhat ten, Toan, Ly | 0 Quay lai
+1 In thong tin | 2 Cap nhat ten, Toan, Ly | 0 Quay lai
+1 Them | 2 In theo ma | 3 Tim/sua | 4 Luu | 5 Doc | 6 In theo ten | 0 Thoat
+SV02 | 101 | Le Binh Moi | 9 9 9 | TB=9
+SV03 | 102 | Nguyen Chi | 6 7 8 | TB=7
+SV01 | 101 | Tran An | 8 9 7 | TB=8
+1 Them | 2 In theo ma | 3 Tim/sua | 4 Luu | 5 Doc | 6 In theo ten | 0 Thoat
+Da luu file
+1 Them | 2 In theo ma | 3 Tim/sua | 4 Luu | 5 Doc | 6 In theo ten | 0 Thoat
+
+--- Noi dung sinhvien.txt ---
+3
+"SV02" 101 "Le Binh Moi" 9 9 9
+"SV01" 101 "Tran An" 8 9 7
+"SV03" 102 "Nguyen Chi" 6 7 8

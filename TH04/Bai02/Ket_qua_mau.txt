@@ -1,0 +1,3 @@
+L=1 R=6 Mid=3 gia tri=5
+L=4 R=6 Mid=5 gia tri=9
+Tim thay vi tri 5

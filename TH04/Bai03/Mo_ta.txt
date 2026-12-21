@@ -1,0 +1,3 @@
+Doan ngan nhat co tong >= S bang tim kiem nhi phan
+Tổng tiền tố + tìm kiếm nhị phân. In 0 nếu không tồn tại đoạn.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

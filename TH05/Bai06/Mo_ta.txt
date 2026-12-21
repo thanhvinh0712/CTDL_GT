@@ -1,0 +1,3 @@
+Quan ly khach hang mua ve
+Đề vừa ghi LIFO vừa yêu cầu bán cho người đăng ký trước (FIFO). Dùng DSLK, tạo LIFO bằng thêm đầu, bán nút cuối để đảm bảo FIFO; nếu tạo bằng mục 2 trước thì thêm cuối/bán đầu.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

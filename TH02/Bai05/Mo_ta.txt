@@ -1,0 +1,3 @@
+Tong nghich dao tong binh phuong
+Đệ quy: n giảm 1; giới hạn n để tránh quá sâu hoặc tràn số. TH2 B5 dùng đúng công thức đề, không dùng gợi ý sai.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.

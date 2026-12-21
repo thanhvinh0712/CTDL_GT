@@ -1,0 +1,3 @@
+Tinh gia tri hau to
+Nhập các toán hạng và toán tử cách nhau bằng dấu cách.
+Dữ liệu mẫu: xem Du_lieu_mau.txt. Chạy Chay.bat trong terminal đúng thư mục.
