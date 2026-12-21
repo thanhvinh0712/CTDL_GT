@@ -1,0 +1,5 @@
+Nhap n (1..10000) va loai du lieu (1 tang, 2 giam, 3 ngau nhien, 4 trung lap): Selection Sort: 0.357 ms
+Insertion Sort: 0.076 ms
+Bubble Sort:    0.378 ms
+Quick Sort:     0.022 ms
+Kiem tra: Ca 4 thuat toan cho day tang dan giong nhau.

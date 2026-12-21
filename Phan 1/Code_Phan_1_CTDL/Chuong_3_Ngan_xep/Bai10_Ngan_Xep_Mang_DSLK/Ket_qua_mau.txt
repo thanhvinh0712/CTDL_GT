@@ -1,0 +1,8 @@
+PUSH 8: mang=OK, dslk=OK
+PUSH 3: mang=OK, dslk=OK
+TOP: mang=3, dslk=3
+PUSH 11: mang=OK, dslk=OK
+POP: mang=11, dslk=11
+SIZE: mang=2, dslk=2
+POP: mang=3, dslk=3
+EMPTY: mang=0, dslk=0
